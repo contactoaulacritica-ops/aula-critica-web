@@ -1,33 +1,20 @@
-# Aula Crítica — Sitio Web & Esquema de Plataforma Docente
+# Aula Crítica — Asesorías en Evaluación Docente (Sitio Web & Centro de Ebooks)
 
-Proyecto web profesional y prototipo interactivo de plataforma de clases/estudio para **Aula Crítica** (asesorías técnico-pedagógicas por videollamada, Portafolio Docente, planificaciones y perfeccionamiento online para docentes de todo Chile).
+Sitio web profesional, catálogo de servicios, centro interactivo de descarga de ebooks gratuitos (estilo Bajo Deslinde) y vista previa de plataforma de apoyo para **Aula Crítica — Asesorías en Evaluación Docente**.
 
-## Estructura del Proyecto (`04_Aula_Critica`)
+## Secciones Implementadas según Requerimiento de las Dueñas
 
-```text
-04_Aula_Critica/
-├── 01_Web/                         # Sitio web + Prototipo Campus listo para desplegar
-│   ├── index.html                  # Landing principal + Campus interactivo + Modales de reserva y reseñas
-│   ├── css/
-│   │   └── styles.css              # Sistema visual editorial con paleta oficial Aula Crítica
-│   ├── js/
-│   │   └── app.js                  # Filtro de planes, reserva inmediata, demo Campus (Docente/Admin) y muro de reseñas
-│   └── assets/
-│       └── images/                 # Logo recortado transparente, isotipo, favicon y fotografías editoriales
-└── 02_Branding/                    # Respaldo de activos originales y guía de identidad
-    ├── BRANDING.md
-    ├── logo_original_aula_critica.png
-    └── paleta_colores_aula_critica.png
-```
-
-## Paleta Oficial Aplicada
-- **Rojo Coral:** `#D2615D`
-- **Amarillo Dorado:** `#E8B25C`
-- **Verde Hoja:** `#507D66`
-- **Azul Carbón:** `#222931`
-- **Negro:** `#020203`
-- **Blanco:** `#FEFEFE`
-
-## Despliegue Rápido (Cloudflare Pages / GitHub Pages)
-1. Subir el contenido de `01_Web` a un repositorio GitHub (sin comando de build necesario, directorio raíz `/`).
-2. Conectar a **Cloudflare Pages** o activar **GitHub Pages** en la rama `main`.
+1. **Identidad Oficial:** Nombre **Aula Crítica** acompañado siempre de la bajada **Asesorías en Evaluación Docente**.
+2. **Qué Hacemos / Nuestros Servicios (`#servicios`):**
+   - Asesorías individuales en portafolio docente
+   - Talleres grupales
+   - Asesorías a establecimientos
+   - Capacitaciones
+   - **Forma de trabajo:** Modalidad **Virtual (todo Chile)** y/o **Presencial** (y programas mixtos).
+3. **Quiénes Somos (`#quienes-somos`):** Presentación de las dos profesoras fundadoras especialistas.
+4. **Precios (`#precios`):** Valores transparentes filtrables por los 4 servicios con botón directo **Contratar Ahora**.
+5. **Centro de Descarga de Material / Ebooks de Regalo (`#ebooks`):** Módulo interactivo inspirado en Bajo Deslinde con categorías, fichas numeradas (`01` a `06`), 4 pilares clave, formulario de captura de contacto docente/UTP y **descarga inmediata de 6 Ebooks PDF reales** alojados en `assets/docs/`.
+6. **Logros (`#logros`):** Indicadores de impacto en tramos, cobertura y acompañamiento.
+7. **Fotos (`#fotos`):** Galería dedicada filtrable por modalidad (Virtual, Presencial/Establecimientos, Logros) con visor ampliable (lightbox).
+8. **Reseñas / Testimonios (`#resenas`):** Testimonios verificados + publicación interactiva de nuevas reseñas.
+9. **Contratar Ahora + Correo y Teléfono (`#contratar`):** Canales visibles (`contacto@aulacritica.cl` y teléfono/WhatsApp editable) + formulario directo eligiendo servicio y modalidad Virtual y/o Presencial.

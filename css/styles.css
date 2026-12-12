@@ -1465,7 +1465,7 @@ button, input, select, textarea {
 .site-footer {
   background: var(--charcoal);
   color: rgba(254, 254, 254, 0.8);
-  padding: 4rem 0 2rem;
+  padding: 4rem 0 6.2rem;
   margin-top: 4rem;
 }
 
@@ -1519,7 +1519,45 @@ button, input, select, textarea {
   flex-wrap: wrap;
   gap: 1rem;
   font-size: 0.82rem;
-  color: rgba(254, 254, 254, 0.58);
+  color: rgba(254, 254, 254, 0.68);
+}
+
+.redenlace-credit {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: rgba(254, 254, 254, 0.78);
+  font-size: 0.82rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(254, 254, 254, 0.08);
+  background: rgba(254, 254, 254, 0.03);
+  transition: all var(--transition);
+}
+
+.redenlace-credit strong {
+  color: rgba(254, 254, 254, 0.94);
+  font-weight: 700;
+}
+
+.redenlace-logo {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  opacity: 0.88;
+  transition: transform var(--transition), opacity var(--transition), filter var(--transition);
+}
+
+.redenlace-credit:hover {
+  color: var(--white) !important;
+  border-color: rgba(254, 254, 254, 0.22);
+  background: rgba(254, 254, 254, 0.08);
+  transform: translateY(-1px);
+}
+
+.redenlace-credit:hover .redenlace-logo {
+  opacity: 1;
+  transform: scale(1.08);
 }
 
 /* ==========================================================================

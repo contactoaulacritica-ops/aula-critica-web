@@ -1465,7 +1465,7 @@ button, input, select, textarea {
 .site-footer {
   background: var(--charcoal);
   color: rgba(254, 254, 254, 0.8);
-  padding: 4rem 0 6.2rem;
+  padding: 4rem 0 0;
   margin-top: 4rem;
 }
 
@@ -1473,8 +1473,7 @@ button, input, select, textarea {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
   gap: 2.5rem;
-  padding-bottom: 2.8rem;
-  border-bottom: 1px solid rgba(254, 254, 254, 0.1);
+  padding-bottom: 4.5rem;
 }
 
 .footer-brand-box {
@@ -1511,53 +1510,57 @@ button, input, select, textarea {
   color: var(--gold);
 }
 
+/* Clon exacto 1:1 de Footer.tsx en Bajo Deslinde:
+   border-t border-white/15 py-6 text-xs text-white/80 md:flex-row md:items-center md:justify-between */
 .footer-bottom {
-  padding-top: 1.6rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 1.5rem 0;
   display: flex;
+  flex-direction: row;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 1rem;
-  font-size: 0.82rem;
-  color: rgba(254, 254, 254, 0.68);
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: rgba(255, 255, 255, 0.8);
 }
 
+/* Clon exacto 1:1 del enlace Red-Enlace en Bajo Deslinde:
+   flex items-center gap-2 text-white/70 hover:text-white transition-colors text-xs group */
 .redenlace-credit {
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
-  color: rgba(254, 254, 254, 0.78);
-  font-size: 0.82rem;
-  padding: 0.35rem 0.7rem;
-  border-radius: var(--radius-pill);
-  border: 1px solid rgba(254, 254, 254, 0.08);
-  background: rgba(254, 254, 254, 0.03);
-  transition: all var(--transition);
+  gap: 0.5rem;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 400;
+  text-decoration: none;
+  background: transparent;
+  border: none;
+  padding: 0;
+  transition: color 0.15s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.redenlace-credit strong {
-  color: rgba(254, 254, 254, 0.94);
-  font-weight: 700;
-}
-
+/* Clon exacto 1:1 del logo en Bajo Deslinde:
+   h-4 w-auto opacity-70 group-hover:opacity-100 transition-opacity grayscale group-hover:grayscale-0 */
 .redenlace-logo {
-  width: 20px;
-  height: 20px;
-  object-fit: contain;
-  opacity: 0.88;
-  transition: transform var(--transition), opacity var(--transition), filter var(--transition);
+  display: inline-block;
+  height: 16px;
+  width: auto;
+  opacity: 0.7;
+  filter: grayscale(100%);
+  transition: opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), filter 0.15s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .redenlace-credit:hover {
-  color: var(--white) !important;
-  border-color: rgba(254, 254, 254, 0.22);
-  background: rgba(254, 254, 254, 0.08);
-  transform: translateY(-1px);
+  color: #ffffff !important;
 }
 
 .redenlace-credit:hover .redenlace-logo {
   opacity: 1;
-  transform: scale(1.08);
+  filter: grayscale(0%);
 }
 
 /* ==========================================================================
@@ -1659,7 +1662,7 @@ button, input, select, textarea {
   align-items: center;
   gap: 0.55rem;
   box-shadow: 0 12px 28px rgba(80, 125, 102, 0.38);
-  transition: transform var(--transition);
+  transition: transform var(--transition), background var(--transition);
 }
 
 .wa-float:hover {

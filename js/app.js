@@ -277,9 +277,25 @@ document.addEventListener('DOMContentLoaded', () => {
   const navToggle = document.getElementById('navToggle');
   const mainNav = document.getElementById('mainNav');
 
-  window.addEventListener('scroll', () => {
+  const waFloatBtn = document.querySelector('.wa-float');
+  const footerBottomBar = document.getElementById('footerBottomBar');
+
+  function syncScrollUI() {
     header.classList.toggle('scrolled', window.scrollY > 16);
-  });
+    if (waFloatBtn && footerBottomBar) {
+      const rect = footerBottomBar.getBoundingClientRect();
+      const visibleFooterBar = window.innerHeight - rect.top;
+      if (visibleFooterBar > 0) {
+        waFloatBtn.style.bottom = `${Math.max(22, Math.round(visibleFooterBar + 14))}px`;
+      } else {
+        waFloatBtn.style.bottom = '22px';
+      }
+    }
+  }
+
+  window.addEventListener('scroll', syncScrollUI, { passive: true });
+  window.addEventListener('resize', syncScrollUI);
+  syncScrollUI();
 
   if (navToggle && mainNav) {
     navToggle.addEventListener('click', () => {

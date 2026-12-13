@@ -2397,3 +2397,184 @@ button, input, select, textarea {
     padding: 1.35rem;
   }
 }
+
+
+/* ==========================================================================
+   PERFILES REALES FUNDADORAS, TALLERES OFICIALES & LÍNEA DE TIEMPO LEY 20.903
+   ========================================================================== */
+.founder-photo {
+  width: 96px;
+  height: 112px;
+  border-radius: 20px;
+  object-fit: cover;
+  object-position: center top;
+  flex-shrink: 0;
+  border: 3px solid var(--white);
+  box-shadow: var(--shadow-sm);
+}
+
+.cpeip-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.cpeip-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 0.28rem 0.72rem;
+  border-radius: var(--radius-pill);
+}
+
+.cpeip-gold {
+  background: var(--gold-soft);
+  color: var(--gold-deep);
+  border: 1px solid var(--gold-border);
+}
+
+.cpeip-leaf {
+  background: var(--leaf-soft);
+  color: var(--leaf);
+  border: 1px solid var(--leaf-border);
+}
+
+.founder-cv-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+  font-size: 0.85rem;
+  color: var(--charcoal);
+  padding: 0.9rem 1rem;
+  background: var(--paper);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+}
+
+.founder-cv-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.founder-cv-list li::before {
+  content: '•';
+  color: var(--coral);
+  font-weight: 800;
+}
+
+.areas-ribbon {
+  margin-top: 2.2rem;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem 1.8rem;
+  box-shadow: var(--shadow-xs);
+}
+
+.areas-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 0.8rem;
+}
+
+.area-chip {
+  font-size: 0.81rem;
+  font-weight: 600;
+  padding: 0.4rem 0.9rem;
+  border-radius: var(--radius-pill);
+  background: var(--paper);
+  color: var(--charcoal);
+  border: 1px solid var(--border);
+}
+
+/* Programa de 3 Talleres Prácticos (2 hrs cronológicas) */
+.workshops-box {
+  margin-top: 2.8rem;
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 2.3rem;
+}
+
+.workshops-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.35rem;
+  margin-top: 1.6rem;
+}
+
+.workshop-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.55rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  box-shadow: var(--shadow-xs);
+}
+
+.workshop-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.workshop-detail-item {
+  font-size: 0.83rem;
+  color: var(--muted);
+  line-height: 1.52;
+}
+
+.workshop-detail-item strong {
+  color: var(--charcoal);
+}
+
+/* Línea de Tiempo Evaluación Docente en Chile */
+.timeline-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.15rem;
+  margin-top: 1.8rem;
+}
+
+.timeline-step {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--gold);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+}
+
+.timeline-year {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--coral);
+  margin-bottom: 0.25rem;
+}
+
+@media (max-width: 1040px) {
+  .workshops-grid {
+    grid-template-columns: 1fr;
+  }
+  .timeline-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .timeline-grid {
+    grid-template-columns: 1fr;
+  }
+  .workshops-box {
+    padding: 1.4rem;
+  }
+}

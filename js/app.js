@@ -1,125 +1,124 @@
 /* ==========================================================================
    AULA CRÍTICA — Asesorías en Evaluación Docente
-   Lógica Interactiva: Precios (4 Servicios), Hub de Ebooks estilo Bajo Deslinde,
-   Galería de Fotos con Visor, Reseñas y Contratación Inmediata
+   Datos Oficiales: Paulina Ogalde Olivares & Karla Ramos Reyes
+   Contactos Reales: contacto.aulacritica@gmail.com | +56 9 3767 3340 | +56 9 7964 5688
    ========================================================================== */
+
+const OFFICIAL_WA_PHONE = '56937673340';
 
 const PRICING_PLANS = [
   {
-    id: 'portafolio-sesion',
-    category: 'individual',
-    modality: '💻 Virtual 1 a 1 (o Presencial según zona)',
-    name: 'Asesoría Individual Puntual en Portafolio',
-    summary: 'Sesión personalizada de 60 minutos para destrabar un módulo específico, revisar redacción reflexiva o validar coherencia curricular.',
-    price: '$32.000',
-    unit: 'CLP / sesión individual',
-    featured: false,
-    slotNote: 'Incluye minuta escrita de mejoras + grabación',
-    features: [
-      'Revisión diagnóstica previa de tu avance de Portafolio',
-      'Trabajo en vivo sobre rúbricas oficiales de Evaluación Docente',
-      'Orientación para Módulo 1, Clase Grabada o Trabajo Colaborativo',
-      'Modalidad Virtual a todo Chile o Presencial acordada'
-    ]
-  },
-  {
-    id: 'portafolio-completo',
-    category: 'individual',
-    modality: '⭐ Más Solicitado · Virtual y/o Presencial',
-    name: 'Programa Integral Portafolio Docente',
-    summary: 'Acompañamiento personalizado de principio a fin en Módulos 1, 2 y 3 junto a las dos profesoras especialistas.',
-    price: '$145.000',
-    unit: 'CLP / programa completo (facilidades de pago)',
-    featured: true,
-    slotNote: 'Cupos personalizados limitados por temporada',
-    features: [
-      '4 sesiones individuales 1 a 1 de acompañamiento profundo',
-      'Revisión detallada línea por línea de todas las tareas del Portafolio',
-      'Preparación de guion y preguntas metacognitivas de Clase Grabada',
-      'Acceso a material descargable, plantillas y seguimiento continuo'
-    ]
-  },
-  {
-    id: 'taller-grupal',
+    id: 'modulo-1-mbe',
     category: 'talleres',
-    modality: '👥 Grupos Reducidos · Virtual o Presencial',
-    name: 'Talleres Grupales Prácticos',
-    summary: 'Jornadas colaborativas entre docentes para trabajar módulos del Portafolio, reflexión pedagógica, DUA y evaluación.',
-    price: '$19.900',
-    unit: 'CLP / participante por taller',
+    modality: '👥 Mínimo 8 docentes · Virtual y/o Presencial',
+    name: 'Módulo 1: Análisis del Marco para la Buena Enseñanza',
+    summary: 'Módulo formativo práctico enfocado en estándares del MBE vigentes y su aplicación directa en las evidencias de Evaluación Docente.',
+    price: '$25.000',
+    unit: 'CLP por persona (mín. 8 participantes)',
     featured: false,
-    slotNote: 'Valores preferenciales para grupos de colegas',
+    slotNote: 'Incluye materiales digitales, físicos y certificado',
     features: [
-      'Taller práctico de 2 horas con ejercicios aplicados a tu nivel',
-      'Análisis de ejemplos reales de desempeño Competente y Destacado',
-      'Cuadernillo digital editable y pauta de autochequeo',
-      'Disponible en formato Online en Vivo o Presencial'
+      'Guía teórica actualizada al Marco para la Buena Enseñanza (MBE)',
+      'Actividades prácticas aplicadas al contexto del establecimiento',
+      'Asesoría personalizada por docentes en Tramo Experto I',
+      'Certificado oficial de participación incluido'
     ]
   },
   {
-    id: 'capacitacion-docente',
-    category: 'capacitaciones',
-    modality: '🎓 Certificable · Virtual y/o Presencial',
-    name: 'Capacitaciones Docentes Especializadas',
-    summary: 'Ciclos formativos de actualización pedagógica en Decreto 67, Diseño Universal (DUA), pensamiento crítico e instrumentos.',
-    price: '$45.000',
-    unit: 'CLP / docente (o convenio institucional)',
-    featured: false,
-    slotNote: 'Incluye constancia de participación y dossier técnico',
-    features: [
-      'Módulos teórico-prácticos diseñados por profesoras de aula',
-      'Construcción de rúbricas, planificaciones e instrumentos reales',
-      'Ejecución Virtual sincrónica o Presencial en tu comuna',
-      'Material bibliográfico y plantillas listas para implementar'
-    ]
-  },
-  {
-    id: 'asesoria-establecimientos',
-    category: 'establecimientos',
-    modality: '🏫 Colegios, Liceos, Jardines y SLEP / DAEM',
-    name: 'Asesorías a Establecimientos Educacionales',
-    summary: 'Programa institucional a medida junto a Equipos Directivos y UTP para acompañar a toda la cohorte docente evaluada.',
-    price: 'Cotización',
-    unit: 'Plan institucional Virtual, Presencial o Mixto',
+    id: 'modulo-2-portafolio',
+    category: 'talleres',
+    modality: '⭐ Más Solicitado · Mínimo 8 docentes',
+    name: 'Módulo 2: Portafolio Docente (Dimensiones y Construcción)',
+    summary: 'Recorrido práctico por las dimensiones, ejemplos reales y construcción sólida de Planificación, Evaluación, Clase Grabada y Trabajo Colaborativo.',
+    price: '$25.000',
+    unit: 'CLP por persona (mín. 8 participantes)',
     featured: true,
-    slotNote: 'Propuesta técnica y económica en menos de 24 hrs',
+    slotNote: 'Relatoras en ejercicio activo · Tramo Experto I y RMM',
     features: [
-      'Diagnóstico inicial de necesidades del equipo docente y UTP',
-      'Jornadas presenciales en el establecimiento y/o clínicas online',
-      'Acompañamiento en Trabajo Colaborativo (Módulo 3) institucional',
-      'Informe de avance ejecutivo para Dirección y Jefatura UTP'
+      'Análisis de estructura exigida y errores frecuentes en portafolios reales',
+      'Trabajo práctico de congruencia entre OA, actividades e instrumentos',
+      'Material digital y físico entregado a cada docente asistente',
+      'Certificado de participación · Pago vía transferencia o cheque al día'
+    ]
+  },
+  {
+    id: 'modulo-3-entrevista',
+    category: 'talleres',
+    modality: '👥 Mínimo 8 docentes · Virtual y/o Presencial',
+    name: 'Módulo 3: Preparación para Entrevista y Autoevaluación',
+    summary: 'Preparación estratégica para enfrentar la entrevista del evaluador par, autoevaluación y reflexión profesional docente.',
+    price: '$25.000',
+    unit: 'CLP por persona (mín. 8 participantes)',
+    featured: false,
+    slotNote: 'Fechas y horarios coordinados según conveniencia',
+    features: [
+      'Guía teórica y pautas prácticas de reflexión argumentada',
+      'Simulación y orientación personalizada de respuestas pedagógicas',
+      'Materiales de apoyo y certificado de participación',
+      'Ejecución presencial en el establecimiento o virtual sincrónica'
+    ]
+  },
+  {
+    id: 'programa-establecimientos',
+    category: 'establecimientos',
+    modality: '🏫 Colegios, Escuelas, Liceos y SLEP / DAEM',
+    name: 'Programa Institucional Completo (3 Módulos + 3 Talleres)',
+    summary: 'Ejecución integral de los 3 módulos formativos y talleres prácticos (2 hrs cronológicas c/u) para la cohorte docente de tu institución.',
+    price: '$75.000',
+    unit: 'CLP por docente (3 módulos · mín. 8 personas)',
+    featured: true,
+    slotNote: 'Cotización formal válida por 15 días hábiles',
+    features: [
+      'Cobertura completa: MBE + Portafolio (Módulos 1, 2 y 3) + Entrevista',
+      'Talleres de 2 horas cronológicas con plenario y retroalimentación',
+      'Material físico y digital individual + certificados para cada profesor',
+      'Horarios flexibles acordados junto a Dirección y Jefatura UTP'
+    ]
+  },
+  {
+    id: 'portafolio-individual',
+    category: 'individual',
+    modality: '💻 Virtual 1 a 1 (Todo Chile) y/o Presencial',
+    name: 'Asesorías Individuales en Portafolio Docente',
+    summary: 'Acompañamiento personalizado paso a paso junto a Paulina Ogalde y Karla Ramos en Planificación, Clase Grabada y Trabajo Colaborativo.',
+    price: 'A medida',
+    unit: 'Consulta valor por sesión o acompañamiento completo',
+    featured: false,
+    slotNote: 'Atención directa por profesoras Experto I en ejercicio',
+    features: [
+      'Revisión detallada de cada tarea según estándares del MBE',
+      'Estrategias prácticas, recomendaciones y ejemplos concretos',
+      'Orientación en redacción reflexiva, rúbricas y microclase grabada',
+      'Seguimiento cercano, riguroso y humano durante tu proceso'
+    ]
+  },
+  {
+    id: 'capacitaciones-areas',
+    category: 'capacitaciones',
+    modality: '🎓 Perfeccionamiento · Virtual y/o Presencial',
+    name: 'Capacitaciones e Innovación Pedagógica',
+    summary: 'Talleres y cursos especializados para comunidades educativas impartidos por docentes investigadoras y especialistas.',
+    price: 'Cotización',
+    unit: 'Programas adaptados a tu comunidad escolar',
+    featured: false,
+    slotNote: 'Incluye material pedagógico y certificación',
+    features: [
+      'Tecnología, Educación Digital e Inclusión en el aula',
+      'Fomento Lector, Historia, Geografía y Formación Ciudadana',
+      'Educación Patrimonial, Museología Escolar y Educación Medioambiental',
+      'Metodología práctica diseñada por docentes de aula en ejercicio'
     ]
   }
 ];
 
 /* ==========================================================================
-   BASE DE DATOS DEL HUB DE EBOOKS DE REGALO (ESTILO BAJO DESLINDE)
+   CENTRO DE EBOOKS DE REGALO (ESTILO BAJO DESLINDE)
    ========================================================================== */
 const EBOOK_CATEGORIES = [
-  {
-    slug: 'portafolio',
-    icon: '📘',
-    title: 'Portafolio Individual',
-    docIds: ['01', '02']
-  },
-  {
-    slug: 'talleres',
-    icon: '👥',
-    title: 'Talleres Grupales',
-    docIds: ['03', '05']
-  },
-  {
-    slug: 'capacitaciones',
-    icon: '🎓',
-    title: 'Capacitaciones',
-    docIds: ['04', '05']
-  },
-  {
-    slug: 'establecimientos',
-    icon: '🏫',
-    title: 'Asesorías a Establecimientos',
-    docIds: ['06', '03']
-  }
+  { slug: 'portafolio', icon: '📘', title: 'Portafolio Individual', docIds: ['01', '02'] },
+  { slug: 'talleres', icon: '👥', title: 'Talleres Grupales', docIds: ['03', '05'] },
+  { slug: 'capacitaciones', icon: '🎓', title: 'Capacitaciones', docIds: ['04', '05'] },
+  { slug: 'establecimientos', icon: '🏫', title: 'Asesorías a Establecimientos', docIds: ['06', '03'] }
 ];
 
 const EBOOK_DOCS = {
@@ -127,148 +126,148 @@ const EBOOK_DOCS = {
     id: '01',
     docNum: '01',
     shortLabel: 'Portafolio Nivel Destacado',
-    situation: 'Quiero lograr Competente o Destacado en mi Portafolio Docente',
-    badge: 'EBOOK GRATUITO · PORTAFOLIO DOCENTE',
+    situation: 'Quiero desarrollar un Portafolio sólido alineado al MBE',
+    badge: 'EBOOK GRATUITO · MÓDULO 1 PORTAFOLIO',
     title: 'Ruta Práctica al Nivel Destacado en tu Portafolio Docente',
-    subtitle: 'Guía paso a paso para articular Planificación, Evaluación y Reflexión Pedagógica sin agobio.',
+    subtitle: 'Claves para articular Planificación, Instrumentos Evaluativos y Reflexión según el Marco para la Buena Enseñanza.',
     pdfUrl: 'assets/docs/01_Ebook_Portafolio_Docente_Nivel_Destacado.pdf',
     pdfFilename: '01_Ebook_Portafolio_Docente_Nivel_Destacado.pdf',
     keyword: 'PORTAFOLIO',
-    alert: 'El error más frecuente en Evaluación Docente no es la actividad diseñada, sino describir lo que ocurrió en la sala en lugar de analizar pedagógicamente por qué impactó (o no) en el aprendizaje.',
+    alert: 'Uno de los errores más frecuentes detectados en portafolios reales es la falta de congruencia directa entre el OA seleccionado, las actividades propuestas y los criterios de logro de la rúbrica.',
     checkpoints: [
-      { title: 'Coherencia Curricular', description: 'Alinea cada objetivo específico con el OA basal y la experiencia central de aprendizaje.' },
-      { title: 'Uso Pedagógico del Error', description: 'Evidencia cómo retroalimentaste para que el estudiante descubra cómo mejorar.' },
-      { title: 'Análisis con Evidencias', description: 'Sustenta tus reflexiones en respuestas y desempeños concretos de tu curso.' },
-      { title: 'Decisiones de Mejora', description: 'Proyecta ajustes metodológicos pertinentes a la diversidad real de tu aula.' }
+      { title: 'Congruencia OA–Evaluación', description: 'Alinea objetivos específicos, habilidades evaluables e indicadores de logro.' },
+      { title: 'Rúbricas y Observación', description: 'Construye instrumentos claros que evidencien progresión de aprendizaje.' },
+      { title: 'Análisis con Evidencias', description: 'Sustenta tus conclusiones en desempeños reales observados en tu curso.' },
+      { title: 'Estándares del MBE', description: 'Conecta cada decisión pedagógica con el Marco para la Buena Enseñanza.' }
     ],
-    ctaQuestion: '¿Quieres que revisemos tu avance de Portafolio en una asesoría individual?'
+    ctaQuestion: '¿Quieres revisar tu Portafolio con Paulina Ogalde y Karla Ramos?'
   },
   '02': {
     id: '02',
     docNum: '02',
-    shortLabel: 'Clase Grabada 40 Min',
-    situation: 'Debo preparar mi Clase Grabada y preguntas metacognitivas',
-    badge: 'EBOOK GRATUITO · MÓDULO 2 CLASE GRABADA',
-    title: 'Guía Maestra para tu Clase Grabada: Interacción y Metacognición',
-    subtitle: 'Estructura minuto a minuto para demostrar desafío cognitivo, inclusión y cierre pedagógico efectivo.',
+    shortLabel: 'Clase Grabada Efectiva',
+    situation: 'Debo planificar, grabar y reflexionar mi Clase Grabada',
+    badge: 'EBOOK GRATUITO · TALLER CLASE GRABADA',
+    title: 'Guía Maestra para la Elaboración y Reflexión de tu Clase Grabada',
+    subtitle: 'Recomendaciones técnicas, éticas y pedagógicas para evidenciar participación activa, buen manejo del tiempo y preguntas clave.',
     pdfUrl: 'assets/docs/02_Ebook_Clase_Grabada_40_Minutos_Exitosos.pdf',
     pdfFilename: '02_Ebook_Clase_Grabada_40_Minutos_Exitosos.pdf',
     keyword: 'CLASE GRABADA',
-    alert: 'Un cierre efectivo nunca es un resumen dictado por el profesor: deben ser los propios estudiantes quienes verbalicen qué aprendieron, cómo lo lograron y qué dificultades superaron.',
+    alert: 'Además de la interacción en sala, la rúbrica valora cómo escribes posteriormente una reflexión pedagógica clara, argumentada y profesional sobre tu propia clase.',
     checkpoints: [
-      { title: 'Inicio Problematizador', description: 'Activa conocimientos previos con un desafío breve en los primeros 7 minutos.' },
-      { title: 'Alta Demanda Cognitiva', description: 'Formula preguntas abiertas de argumentación y transferencia con contrapreguntas.' },
-      { title: 'Monitoreo y Andamiaje', description: 'Acompaña a los grupos entregando pistas sin resolver la tarea por ellos.' },
-      { title: 'Cierre Protegido (8 min)', description: 'Asegura tiempo real de metacognición y verificación del objetivo al finalizar.' }
+      { title: 'Manejo del Tiempo y Pizarrón', description: 'Estructura inicio, desarrollo y cierre protegiendo los momentos clave.' },
+      { title: 'Participación y Preguntas', description: 'Promueve preguntas abiertas de alta demanda cognitiva y uso de recursos.' },
+      { title: 'Aspectos Técnicos y Éticos', description: 'Cuida audio, encuadre y resguardos éticos exigidos antes de grabar.' },
+      { title: 'Reflexión Argumentada', description: 'Redacta un análisis profesional basado en evidencias de la sesión.' }
     ],
-    ctaQuestion: '¿Te gustaría ensayar el guion de tu Clase Grabada con nosotras?'
+    ctaQuestion: '¿Te gustaría preparar o ensayar tu Clase Grabada con nosotras?'
   },
   '03': {
     id: '03',
     docNum: '03',
     shortLabel: 'Trabajo Colaborativo Mód. 3',
-    situation: 'Necesito estructurar y redactar el Módulo 3 de Trabajo Colaborativo',
-    badge: 'EBOOK GRATUITO · MÓDULO 3 COLABORATIVO',
-    title: 'Módulo 3 sin Secretos: Cómo Narrar un Trabajo Colaborativo Sólido',
-    subtitle: 'Claves para distinguir coordinación administrativa de diálogo pedagógico auténtico entre colegas.',
+    situation: 'Necesito documentar y narrar el Módulo 3 de Trabajo Colaborativo',
+    badge: 'EBOOK GRATUITO · COMUNIDAD DOCENTE',
+    title: 'Módulo 3 sin Secretos: Trabajo Colaborativo y Comunidad Profesional',
+    subtitle: 'Cómo evidenciar co-planificación, observación entre pares y análisis de resultados con foco en propósito, impacto y reflexión.',
     pdfUrl: 'assets/docs/03_Ebook_Trabajo_Colaborativo_Modulo_3.pdf',
     pdfFilename: '03_Ebook_Trabajo_Colaborativo_Modulo_3.pdf',
-    keyword: 'MÓDULO 3',
-    alert: 'Repartirse materiales o actos escolares no puntúa como trabajo colaborativo: la rúbrica exige evidenciar reflexión conjunta sobre una necesidad de aprendizaje de los estudiantes.',
+    keyword: 'TRABAJO COLABORATIVO',
+    alert: 'El trabajo colaborativo auténtico va más allá de acuerdos administrativos: requiere mostrar diálogo pedagógico, intervención conjunta (por ejemplo en comprensión lectora o SIMCE) y continuidad.',
     checkpoints: [
-      { title: 'Problema de Aprendizaje', description: 'Parte siempre desde una brecha o desafío pedagógico real del estudiantado.' },
-      { title: 'Diálogo entre Pares', description: 'Explicita qué perspectivas aportaron los colegas y cómo enriquecieron la decisión.' },
-      { title: 'Seguimiento en Aula', description: 'Muestra cómo evaluaron en conjunto el impacto de lo implementado.' },
-      { title: 'Aprendizaje Profesional', description: 'Reflexiona sobre qué transformó esta experiencia en tu propia práctica docente.' }
+      { title: 'Propósito Pedagógico', description: 'Define la problemática de aprendizaje estudiantil que movilizó al equipo.' },
+      { title: 'Co-diseño de Estrategias', description: 'Documenta co-planificación, análisis de resultados u observación entre pares.' },
+      { title: 'Impacto en Estudiantes', description: 'Relata qué avances y evidencias concretas observaron tras la intervención.' },
+      { title: 'Reflexión y Continuidad', description: 'Explicita el aprendizaje profesional logrado junto a tus colegas.' }
     ],
-    ctaQuestion: '¿Quieres trabajar el Módulo 3 en un taller grupal o asesoría?'
+    ctaQuestion: '¿Coordinamos el Taller 3 de Trabajo Colaborativo para tu equipo o grupo?'
   },
   '04': {
     id: '04',
     docNum: '04',
-    shortLabel: 'Decreto 67 y Rúbricas',
-    situation: 'Quiero mejorar mis rúbricas e instrumentos de Evaluación Formativa',
-    badge: 'EBOOK GRATUITO · CAPACITACIÓN DECRETO 67',
-    title: 'Evaluación Formativa y Rúbricas Auténticas bajo el Decreto 67',
-    subtitle: 'Criterios prácticos para construir instrumentos claros, justos y orientados a la toma de decisiones.',
+    shortLabel: 'Instrumentos y Rúbricas',
+    situation: 'Quiero perfeccionar mis instrumentos evaluativos y rúbricas',
+    badge: 'EBOOK GRATUITO · EVALUACIÓN & CURRÍCULUM',
+    title: 'Evaluación Formativa y Diseño de Rúbricas Alineadas al Currículo',
+    subtitle: 'Herramientas prácticas para elaborar indicadores de evaluación, guías de observación y criterios de logro.',
     pdfUrl: 'assets/docs/04_Ebook_Evaluacion_Formativa_Decreto_67.pdf',
     pdfFilename: '04_Ebook_Evaluacion_Formativa_Decreto_67.pdf',
-    keyword: 'DECRETO 67',
-    alert: 'Una rúbrica pedagógica no cuenta cantidad de errores («tiene 2 errores»): describe cualitativamente la progresión de calidad en el desempeño del estudiante.',
+    keyword: 'RÚBRICAS',
+    alert: 'Una rúbrica bien construida orienta tanto al docente como al estudiante, describiendo cualitativamente qué evidencia demuestra el logro de la habilidad.',
     checkpoints: [
-      { title: 'Criterios Transparentes', description: 'Socializa y modela los indicadores antes de iniciar la actividad evaluativa.' },
-      { title: 'Descriptores Graduales', description: 'Redacta niveles claros centrados en lo que el estudiante logra evidenciar.' },
-      { title: 'Feedback Descriptivo', description: 'Retroalimenta durante el proceso con preguntas que movilicen la mejora.' },
-      { title: 'Decisiones con Datos', description: 'Usa los resultados para ajustar la enseñanza en la clase siguiente.' }
+      { title: 'Habilidades Evaluables', description: 'Identifica con nitidez la habilidad cognitiva dentro del OA nacional.' },
+      { title: 'Criterios Graduales', description: 'Redacta descriptores observables y progresivos sin ambigüedades.' },
+      { title: 'Retroalimentación Efectiva', description: 'Usa el instrumento para guiar mejoras reales durante el aprendizaje.' },
+      { title: 'Decisiones Pedagógicas', description: 'Ajusta tu planificación a partir de la evidencia recogida en sala.' }
     ],
-    ctaQuestion: '¿Buscas una capacitación práctica en Evaluación y Decreto 67?'
+    ctaQuestion: '¿Buscas capacitación práctica en Currículum y Evaluación?'
   },
   '05': {
     id: '05',
     docNum: '05',
-    shortLabel: 'Planificación DUA',
-    situation: 'Busco aplicar estrategias DUA e inclusión real en mis clases',
-    badge: 'EBOOK GRATUITO · TALLERES & DUA',
-    title: 'Planificación Diversificada y Estrategias DUA Aplicadas al Aula',
-    subtitle: 'Cómo diseñar clases con múltiples formas de implicación, representación y expresión sin sobrecargarte.',
+    shortLabel: 'Inclusión y Diversificación',
+    situation: 'Busco fortalecer la inclusión e innovación pedagógica en el aula',
+    badge: 'EBOOK GRATUITO · INNOVACIÓN E INCLUSIÓN',
+    title: 'Estrategias de Inclusión, Fomento Lector e Innovación en el Aula',
+    subtitle: 'Orientaciones prácticas desde nuestra experiencia real en escuelas públicas para contextos escolares diversos.',
     pdfUrl: 'assets/docs/05_Ebook_Planificacion_Diversificada_DUA.pdf',
     pdfFilename: '05_Ebook_Planificacion_Diversificada_DUA.pdf',
-    keyword: 'DUA',
-    alert: 'Implementar DUA no es redactar 35 planificaciones individuales distintas, sino anticipar barreras y ofrecer opciones flexibles para todo el curso desde el diseño inicial.',
+    keyword: 'INCLUSIÓN',
+    alert: 'La innovación pedagógica efectiva nace de conocer el contexto real de tus estudiantes, integrando lectura, patrimonio, tecnología e inclusión con sentido formativo.',
     checkpoints: [
-      { title: 'Lectura de Barreras', description: 'Detecta barreras del formato o instrucción antes de rotular al estudiante.' },
-      { title: 'Múltiples Representaciones', description: 'Combina apoyos visuales, modelaje concreto y organizadores gráficos.' },
-      { title: 'Opciones de Expresión', description: 'Permite evidenciar el mismo OA por vía oral, escrita, visual o práctica.' },
-      { title: 'Co-enseñanza Efectiva', description: 'Articula roles activos entre docente de aula y equipo PIE en toda la clase.' }
+      { title: 'Estrategias Contextualizadas', description: 'Conecta los contenidos con el territorio, patrimonio e intereses del curso.' },
+      { title: 'Múltiples Formas de Acceso', description: 'Diversifica recursos visuales, digitales y lectores para derribar barreras.' },
+      { title: 'Opciones de Expresión', description: 'Permite demostrar aprendizajes mediante distintas producciones.' },
+      { title: 'Trabajo Articulado', description: 'Potencia la colaboración entre asignaturas y equipos de apoyo.' }
     ],
-    ctaQuestion: '¿Te interesa un taller grupal o capacitación en planificación DUA?'
+    ctaQuestion: '¿Te interesa una capacitación en Inclusión, Fomento Lector o Patrimonio?'
   },
   '06': {
     id: '06',
     docNum: '06',
-    shortLabel: 'Guía Colegios y UTP',
-    situation: 'Soy Director/a o Jefe/a UTP y quiero apoyar a mis docentes evaluados',
+    shortLabel: 'Propuesta Colegios y UTP',
+    situation: 'Soy Director/a o Jefe/a UTP y quiero capacitar a mi equipo docente',
     badge: 'EBOOK GRATUITO · ESTABLECIMIENTOS & UTP',
-    title: 'Guía para Establecimientos y UTP: Plan Anual en Evaluación Docente',
-    subtitle: 'Hoja de ruta institucional para acompañar a tu equipo docente, reducir el agobio y elevar tramos.',
+    title: 'Guía para Establecimientos y UTP: Plan Formativo en Evaluación Docente',
+    subtitle: 'Cómo implementar los 3 módulos y talleres prácticos de Aula Crítica para elevar tramos y fortalecer tu comunidad escolar.',
     pdfUrl: 'assets/docs/06_Ebook_Equipos_Directivos_UTP_Evaluacion_Docente.pdf',
     pdfFilename: '06_Ebook_Equipos_Directivos_UTP_Evaluacion_Docente.pdf',
-    keyword: 'ESTABLECIMIENTOS',
-    alert: 'Cuando el establecimiento acompaña formativamente desde el primer semestre —y no solo en las semanas previas al cierre—, disminuye el estrés docente y suben significativamente los resultados.',
+    keyword: 'PROPUESTA UTP',
+    alert: 'En el marco de la Ley N° 20.903, acompañar oportunamente al cuerpo docente impacta directamente en sus tramos profesionales, incentivos, becas y mejora educativa institucional.',
     checkpoints: [
-      { title: 'Diagnóstico de Cohorte', description: 'Identifica temprano quiénes se evalúan, niveles y nudos críticos prioritarios.' },
-      { title: 'Tiempo Colaborativo Real', description: 'Protege espacios de diálogo pedagógico que fortalezcan el Módulo 3.' },
-      { title: 'Observación Formativa', description: 'Acompaña el aula con pautas amigables orientadas a la reflexión, no al control.' },
-      { title: 'Asesoría Especializada', description: 'Complementa el trabajo UTP con talleres presenciales o virtuales de Aula Crítica.' }
+      { title: 'Módulo 1: Análisis MBE', description: 'Apropiación práctica de los estándares vigentes del desempeño docente.' },
+      { title: 'Módulo 2: Portafolio Docente', description: 'Talleres de 2 horas para Planificación, Clase Grabada y Colaborativo.' },
+      { title: 'Módulo 3: Entrevista Par', description: 'Preparación segura para la entrevista y autoevaluación docente.' },
+      { title: 'Material Físico y Digital', description: 'Incluye carpetas de trabajo y certificación para cada profesor participante.' }
     ],
-    ctaQuestion: '¿Coordinamos una reunión diagnóstica para tu establecimiento?'
+    ctaQuestion: '¿Solicitamos una cotización formal para los docentes de tu establecimiento?'
   }
 };
 
 const PHOTOS_GALLERY = [
   {
+    src: 'assets/images/afiche-paulina-ogalde.jpg',
+    tag: 'Relatora Fundadora · Experto I y RMM',
+    category: 'equipo',
+    title: 'Paulina Ogalde Olivares — Profesora Ed. Gral. Básica, Miembro Red Maestros de Maestros (19 años en aula)'
+  },
+  {
+    src: 'assets/images/afiche-karla-ramos.jpg',
+    tag: 'Relatora Fundadora · Experto I y Magíster',
+    category: 'equipo',
+    title: 'Karla Ramos Reyes — Profesora de Historia y Geografía, Mg. en Patrimonio y Doctorando en Educación'
+  },
+  {
     src: 'assets/images/foto-taller-presencial.jpg',
     tag: 'Presencial · Establecimientos',
     category: 'presencial',
-    title: 'Taller presencial de Evaluación Docente y Trabajo Colaborativo junto a equipo docente'
-  },
-  {
-    src: 'assets/images/hero-asesoras.jpg',
-    tag: 'Equipo Fundador',
-    category: 'virtual',
-    title: 'Nuestras dos profesoras fundadoras preparando sesiones de acompañamiento personalizado'
+    title: 'Talleres prácticos de 2 horas cronológicas con entrega de material físico y digital para cada docente'
   },
   {
     src: 'assets/images/logro-videollamada.jpg',
     tag: 'Modalidad Virtual · Todo Chile',
     category: 'virtual',
-    title: 'Taller grupal en vivo conectando a docentes de distintas regiones del país'
-  },
-  {
-    src: 'assets/images/logro-docente-feliz.jpg',
-    tag: 'Logros Portafolio',
-    category: 'logros',
-    title: 'Docentes acompañados celebrando resultados destacados en su Evaluación Docente'
+    title: 'Asesorías y talleres sincrónicos online impartidos por docentes de aula en ejercicio'
   }
 ];
 
@@ -276,7 +275,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const header = document.querySelector('.site-header');
   const navToggle = document.getElementById('navToggle');
   const mainNav = document.getElementById('mainNav');
-
   const waFloatBtn = document.querySelector('.wa-float');
   const footerBottomBar = document.getElementById('footerBottomBar');
 
@@ -310,17 +308,15 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* ========================================================================
-     1. SECCIÓN PRECIOS (4 SERVICIOS OFICIALES)
-     ======================================================================== */
+  /* 1. PRECIOS */
   const plansContainer = document.getElementById('plansContainer');
   const filterButtons = document.querySelectorAll('[data-price-filter]');
 
-  function renderPlans(filter = 'todos') {
+  function renderPlans(filter = 'principales') {
     if (!plansContainer) return;
     let items = PRICING_PLANS;
     if (filter === 'principales') {
-      items = [PRICING_PLANS[1], PRICING_PLANS[2], PRICING_PLANS[4]];
+      items = [PRICING_PLANS[1], PRICING_PLANS[3], PRICING_PLANS[4]];
     } else if (filter !== 'todos') {
       items = PRICING_PLANS.filter(p => p.category === filter);
     }
@@ -360,9 +356,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   renderPlans('principales');
 
-  /* ========================================================================
-     2. CENTRO INTERACTIVO DE EBOOKS DE REGALO (ESTILO BAJO DESLINDE)
-     ======================================================================== */
+  /* 2. CENTRO DE EBOOKS DE REGALO */
   let activeEbookCat = 'portafolio';
   let activeEbookId = '01';
 
@@ -376,12 +370,9 @@ document.addEventListener('DOMContentLoaded', () => {
   function renderEbookHub() {
     if (!catTabsEl || !docChipsEl || !ebookLeftEl) return;
     const cat = EBOOK_CATEGORIES.find(c => c.slug === activeEbookCat) || EBOOK_CATEGORIES[0];
-    if (!cat.docIds.includes(activeEbookId)) {
-      activeEbookId = cat.docIds[0];
-    }
+    if (!cat.docIds.includes(activeEbookId)) activeEbookId = cat.docIds[0];
     const doc = EBOOK_DOCS[activeEbookId];
 
-    // Render Category Pills
     catTabsEl.innerHTML = EBOOK_CATEGORIES.map(c => `
       <button type="button" class="ebook-cat-btn ${c.slug === activeEbookCat ? 'active' : ''}" data-ecat="${c.slug}">
         <span>${c.icon}</span>
@@ -399,7 +390,6 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
 
-    // Render Sub-chips
     docChipsEl.innerHTML = cat.docIds.map(id => {
       const d = EBOOK_DOCS[id];
       return `
@@ -419,21 +409,20 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     const waText = encodeURIComponent(
-      `Hola Aula Crítica, me interesa el Ebook N° ${doc.docNum} "${doc.shortLabel}" y quisiera consultar por asesoría (Palabra clave: ${doc.keyword}).`
+      `Hola Paulina y Karla (Aula Crítica), me interesa el Ebook N° ${doc.docNum} "${doc.shortLabel}" y quisiera consultar por asesoría (${doc.keyword}).`
     );
 
-    // Render Left Column
     ebookLeftEl.innerHTML = `
       <div class="ebook-badge-row">
         <span class="ebook-pill">${doc.badge}</span>
-        <span class="ebook-authority-tag">Aula Crítica · Asesorías en Evaluación Docente</span>
+        <span class="ebook-authority-tag">Aula Crítica · Paulina Ogalde &amp; Karla Ramos</span>
       </div>
 
       <h3 class="ebook-main-title">${doc.title}</h3>
       <p class="ebook-main-sub">${doc.subtitle}</p>
 
       <div class="ebook-alert-box">
-        <h4>⚠️ Clave Pedagógica antes de avanzar</h4>
+        <h4>⚠️ Clave Pedagógica (Marco para la Buena Enseñanza)</h4>
         <p>${doc.alert}</p>
       </div>
 
@@ -453,20 +442,19 @@ document.addEventListener('DOMContentLoaded', () => {
       <div class="ebook-seal">
         <div class="ebook-seal-badge">AC</div>
         <div style="font-size:0.8rem;">
-          <strong style="display:block; color:var(--white);">Material elaborado por Aula Crítica · Dos Profesoras Especialistas</strong>
-          <span style="color:rgba(254,254,254,0.72);">Atención Virtual en todo Chile y/o Presencial en establecimientos</span>
+          <strong style="display:block; color:var(--white);">Paulina Ogalde &amp; Karla Ramos · Docentes en Tramo Experto I (CPEIP)</strong>
+          <span style="color:rgba(254,254,254,0.72);">Red Maestros de Maestros · Modalidad Virtual y/o Presencial</span>
         </div>
       </div>
 
       <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.85rem;">
         <strong style="font-size:0.9rem; color:var(--white);">${doc.ctaQuestion}</strong>
-        <a href="https://wa.me/56900000000?text=${waText}" target="_blank" rel="noreferrer" class="btn btn-campus btn-sm" style="background:var(--leaf); color:var(--white); border-color:transparent;">
-          💬 Consultar este tema por WhatsApp
+        <a href="https://wa.me/${OFFICIAL_WA_PHONE}?text=${waText}" target="_blank" rel="noreferrer" class="btn btn-campus btn-sm" style="background:var(--leaf); color:var(--white); border-color:transparent;">
+          💬 Consultar directo por WhatsApp
         </a>
       </div>
     `;
 
-    // Render Right Cover Header
     if (ebookCoverHeaderEl) {
       ebookCoverHeaderEl.innerHTML = `
         <div class="ebook-mini-cover">
@@ -510,7 +498,6 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      // 1. Trigger immediate real PDF download
       const a = document.createElement('a');
       a.href = doc.pdfUrl;
       a.download = doc.pdfFilename;
@@ -518,9 +505,8 @@ document.addEventListener('DOMContentLoaded', () => {
       a.click();
       document.body.removeChild(a);
 
-      // 2. Show Bajo-Deslinde-style success panel
       const waDirect = encodeURIComponent(
-        `Hola Aula Crítica, soy ${nombre} (${code} ${fono}). Acabo de descargar el Ebook "${doc.shortLabel}" y me interesa orientación en modalidad ${modalidad}.`
+        `Hola Paulina y Karla (Aula Crítica), soy ${nombre} (${code} ${fono}). Descargué el Ebook "${doc.shortLabel}" y me interesa orientación en modalidad ${modalidad}.`
       );
 
       ebookFormEl.style.display = 'none';
@@ -536,15 +522,15 @@ document.addEventListener('DOMContentLoaded', () => {
           </p>
           ${quiereAsesoria ? `
             <div style="background:rgba(80,125,102,0.2); border:1px solid rgba(80,125,102,0.45); border-radius:12px; padding:0.75rem; font-size:0.79rem; color:#D5F5E3; margin-bottom:1rem; text-align:left;">
-              <strong>✓ Solicitud de orientación registrada:</strong> Nuestras profesoras revisarán tus datos (${modalidad}) para contactarte a ${email.replace(/</g, '&lt;')}.
+              <strong>✓ Solicitud registrada:</strong> Paulina y Karla revisarán tus antecedentes (${modalidad}) para orientarte a ${email.replace(/</g, '&lt;')}.
             </div>
           ` : ''}
           <div style="display:flex; flex-direction:column; gap:0.6rem;">
             <a href="${doc.pdfUrl}" download="${doc.pdfFilename}" class="ebook-download-btn" style="display:inline-flex; align-items:center; justify-content:center; gap:0.45rem;">
               📥 Descargar PDF nuevamente
             </a>
-            <a href="https://wa.me/56900000000?text=${waDirect}" target="_blank" rel="noreferrer" class="btn btn-campus" style="width:100%; background:var(--leaf); color:var(--white); border-color:transparent;">
-              💬 Hablar ahora con las Profesoras por WhatsApp
+            <a href="https://wa.me/${OFFICIAL_WA_PHONE}?text=${waDirect}" target="_blank" rel="noreferrer" class="btn btn-campus" style="width:100%; background:var(--leaf); color:var(--white); border-color:transparent;">
+              💬 Hablar ahora por WhatsApp (+56 9 3767 3340)
             </a>
             <button type="button" id="ebAnotherBtn" style="background:none; border:none; color:rgba(254,254,254,0.68); text-decoration:underline; font-size:0.78rem; margin-top:0.4rem; cursor:pointer;">
               Explorar o descargar otro Ebook de regalo
@@ -560,14 +546,26 @@ document.addEventListener('DOMContentLoaded', () => {
 
   renderEbookHub();
 
-  /* ========================================================================
-     3. GALERÍA DE FOTOS DEDICADA (#fotos) + VISOR LIGHTBOX
-     ======================================================================== */
+  /* 3. GALERÍA DE FOTOS Y VISOR LIGHTBOX (TAMBIÉN USADO POR FICHAS DE RELATORAS) */
   const photosGridEl = document.getElementById('photosGalleryGrid');
   const photoFilterBtns = document.querySelectorAll('[data-photo-filter]');
   const photoLightbox = document.getElementById('photoLightbox');
   const lightboxImg = document.getElementById('lightboxImg');
   const lightboxCaption = document.getElementById('lightboxCaption');
+
+  window.openLightboxImage = function(src, caption) {
+    if (!photoLightbox || !lightboxImg || !lightboxCaption) return;
+    lightboxImg.src = src;
+    lightboxImg.alt = caption;
+    lightboxCaption.textContent = caption;
+    photoLightbox.classList.add('open');
+  };
+
+  document.querySelectorAll('[data-lightbox-src]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      openLightboxImage(btn.dataset.lightboxSrc, btn.dataset.lightboxCaption || '');
+    });
+  });
 
   function renderPhotos(filter = 'todas') {
     if (!photosGridEl) return;
@@ -585,12 +583,7 @@ document.addEventListener('DOMContentLoaded', () => {
     photosGridEl.querySelectorAll('.photo-card').forEach((card, i) => {
       card.addEventListener('click', () => {
         const item = list[i];
-        if (photoLightbox && lightboxImg && lightboxCaption) {
-          lightboxImg.src = item.src;
-          lightboxImg.alt = item.title;
-          lightboxCaption.textContent = `${item.tag} — ${item.title}`;
-          photoLightbox.classList.add('open');
-        }
+        openLightboxImage(item.src, `${item.tag} — ${item.title}`);
       });
     });
   }
@@ -605,9 +598,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   renderPhotos('todas');
 
-  /* ========================================================================
-     4. CAMPUS INTERACTIVO, MODALES DE CONTRATACIÓN Y RESEÑAS
-     ======================================================================== */
+  /* 4. CAMPUS, MODALES DE CONTRATACIÓN (CON REDIRECCIÓN OPCIONAL A WHATSAPP REAL) Y RESEÑAS */
   const campusTabs = document.querySelectorAll('.campus-tab');
   const campusPanels = document.querySelectorAll('.campus-panel');
   const roleBtns = document.querySelectorAll('.role-btn');
@@ -689,8 +680,13 @@ document.addEventListener('DOMContentLoaded', () => {
       const docente = document.getElementById('bookingName').value.trim();
       const plan = document.getElementById('bookingPlan').value;
       const mod = document.getElementById('bookingModality').value;
+      const region = document.getElementById('bookingRegion').value.trim();
+      const msg = encodeURIComponent(
+        `Hola Aula Crítica, soy ${docente} (${region}). Quiero contratar/consultar por "${plan}" en modalidad ${mod}.`
+      );
       bookingModal.classList.remove('open');
-      showToast(`¡Listo, ${docente}! Solicitud registrada para "${plan}" en modalidad ${mod}.`);
+      window.open(`https://wa.me/${OFFICIAL_WA_PHONE}?text=${msg}`, '_blank');
+      showToast(`¡Listo, ${docente}! Abriendo WhatsApp directo de Aula Crítica para confirmar.`);
       bookingForm.reset();
     });
   }
@@ -701,7 +697,12 @@ document.addEventListener('DOMContentLoaded', () => {
       const nombre = document.getElementById('dhNombre').value.trim();
       const servicio = document.getElementById('dhServicio').value;
       const modalidad = document.getElementById('dhModalidad').value;
-      showToast(`¡Gracias ${nombre}! Recibimos tu solicitud de "${servicio}" (${modalidad}). Te contactaremos a la brevedad.`);
+      const detalle = document.getElementById('dhMensaje').value.trim();
+      const msg = encodeURIComponent(
+        `Hola Paulina y Karla (Aula Crítica), soy ${nombre}. Me interesa "${servicio}" en modalidad ${modalidad}. ${detalle ? 'Detalle: ' + detalle : ''}`
+      );
+      window.open(`https://wa.me/${OFFICIAL_WA_PHONE}?text=${msg}`, '_blank');
+      showToast(`¡Gracias ${nombre}! Conectando tu solicitud directamente con el WhatsApp oficial de Aula Crítica.`);
       directHireForm.reset();
     });
   }

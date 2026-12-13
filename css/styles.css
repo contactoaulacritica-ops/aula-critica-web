@@ -2455,13 +2455,17 @@ button, input, select, textarea {
 }
 
 .founder-cv-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.5rem;
+  position: relative;
+  display: block;
+  padding-left: 1.05rem;
+  line-height: 1.5;
 }
 
 .founder-cv-list li::before {
   content: '•';
+  position: absolute;
+  left: 0;
+  top: 0;
   color: var(--coral);
   font-weight: 800;
 }

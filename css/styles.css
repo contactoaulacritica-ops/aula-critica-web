@@ -493,6 +493,9 @@ button, input, select, textarea {
 /* Hero Visual Composition */
 .hero-visual {
   position: relative;
+  max-width: 440px;
+  width: 100%;
+  margin-inline: auto;
 }
 
 .hero-frame {
@@ -502,13 +505,14 @@ button, input, select, textarea {
   border: 6px solid var(--white);
   box-shadow: var(--shadow-lg);
   background: var(--paper-warm);
-  aspect-ratio: 4 / 3.4;
+  aspect-ratio: 819 / 1024;
 }
 
 .hero-frame img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
 }
 
 .hero-float-card {
@@ -517,24 +521,24 @@ button, input, select, textarea {
   backdrop-filter: blur(12px);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 0.85rem 1.05rem;
+  padding: 0.72rem 0.95rem;
   box-shadow: var(--shadow-md);
   display: flex;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.68rem;
   z-index: 3;
 }
 
 .hero-float-top {
-  top: -16px;
-  right: -14px;
-  max-width: 265px;
+  top: -22px;
+  right: -32px;
+  max-width: 232px;
 }
 
 .hero-float-bottom {
-  bottom: -20px;
-  left: -18px;
-  max-width: 290px;
+  bottom: -22px;
+  left: -30px;
+  max-width: 264px;
 }
 
 .float-icon {

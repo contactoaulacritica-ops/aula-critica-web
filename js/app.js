@@ -1,7 +1,7 @@
 /* ==========================================================================
    AULA CRÍTICA — Asesorías en Evaluación Docente
    Datos Oficiales: Paulina Ogalde Olivares & Karla Ramos Reyes
-   Contactos Reales: contacto.aulacritica@gmail.com | +56 9 3767 3340 | +56 9 7964 5688
+   Contactos Reales: contacto@aulacritica.cl | info@aulacritica.cl | +56 9 3767 3340 | +56 9 7964 5688
    ========================================================================== */
 
 const OFFICIAL_WA_PHONE = '56937673340';
